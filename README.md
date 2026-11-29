@@ -33,7 +33,7 @@ O objetivo é registrar minha evolução, praticar os conceitos aprendidos e des
 ### 03. Entrada e saída de dados
 - [x] Saída de dados com `System.out`
 - [x] Entrada de dados com `Scanner`
-- [ ] Formatação de saídas
+- [x] Formatação de saídas
 - [ ] Leitura de diferentes tipos de dados
 
 ### 04. Estruturas de controle
