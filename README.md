@@ -34,7 +34,7 @@ O objetivo é registrar minha evolução, praticar os conceitos aprendidos e des
 - [x] Saída de dados com `System.out`
 - [x] Entrada de dados com `Scanner`
 - [x] Formatação de saídas
-- [ ] Leitura de diferentes tipos de dados
+- [x] Leitura de diferentes tipos de dados
 
 ### 04. Estruturas de controle
 - [ ] Estruturas condicionais (`if`, `else`, `else if`)
