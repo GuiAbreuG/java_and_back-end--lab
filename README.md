@@ -37,8 +37,8 @@ O objetivo é registrar minha evolução, praticar os conceitos aprendidos e des
 - [x] Leitura de diferentes tipos de dados
 
 ### 04. Estruturas de controle
-- [ ] Estruturas condicionais (`if`, `else`, `else if`)
-- [ ] Estrutura `switch`
+- [x] Estruturas condicionais (`if`, `else`, `else if`)
+- [x] Estrutura `switch`
 - [ ] Operador ternário
 - [ ] Estruturas de repetição (`for`, `while`, `do-while`)
 - [ ] Comandos `break` e `continue`
