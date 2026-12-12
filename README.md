@@ -39,7 +39,7 @@ O objetivo é registrar minha evolução, praticar os conceitos aprendidos e des
 ### 04. Estruturas de controle
 - [x] Estruturas condicionais (`if`, `else`, `else if`)
 - [x] Estrutura `switch`
-- [ ] Operador ternário
+- [x] Operador ternário
 - [ ] Estruturas de repetição (`for`, `while`, `do-while`)
 - [ ] Comandos `break` e `continue`
 - [ ] Laços aninhados
