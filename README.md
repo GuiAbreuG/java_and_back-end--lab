@@ -40,7 +40,7 @@ O objetivo é registrar minha evolução, praticar os conceitos aprendidos e des
 - [x] Estruturas condicionais (`if`, `else`, `else if`)
 - [x] Estrutura `switch`
 - [x] Operador ternário
-- [ ] Estruturas de repetição (`for`, `while`, `do-while`)
+- [x] Estruturas de repetição (`for`, `while`, `do-while`)
 - [ ] Comandos `break` e `continue`
 - [ ] Laços aninhados
 
