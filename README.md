@@ -41,7 +41,7 @@ O objetivo é registrar minha evolução, praticar os conceitos aprendidos e des
 - [x] Estrutura `switch`
 - [x] Operador ternário
 - [x] Estruturas de repetição (`for`, `while`, `do-while`)
-- [ ] Comandos `break` e `continue`
+- [x] Comandos `break` e `continue`
 - [ ] Laços aninhados
 
 ### 05. Arrays e Strings
