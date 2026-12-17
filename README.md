@@ -42,7 +42,7 @@ O objetivo é registrar minha evolução, praticar os conceitos aprendidos e des
 - [x] Operador ternário
 - [x] Estruturas de repetição (`for`, `while`, `do-while`)
 - [x] Comandos `break` e `continue`
-- [ ] Laços aninhados
+- [x] Laços aninhados
 
 ### 05. Arrays e Strings
 - [ ] Arrays unidimensionais
