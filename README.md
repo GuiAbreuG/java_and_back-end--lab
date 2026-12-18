@@ -45,7 +45,7 @@ O objetivo é registrar minha evolução, praticar os conceitos aprendidos e des
 - [x] Laços aninhados
 
 ### 05. Arrays e Strings
-- [ ] Arrays unidimensionais
+- [x] Arrays unidimensionais
 - [ ] Matrizes
 - [ ] Percorrendo arrays
 - [ ] Arrays multidimensionais
